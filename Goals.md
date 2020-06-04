@@ -1,0 +1,7 @@
+- Make it easier to find projects going on in the community
+    - The subreddit is not ideal, posts get lost quickly.
+    - Discord is pretty much the same (to Reddit)
+- Highlight finished and long term projects and their members
+    - Make more inexperienced people join them to gain real world experience of working on a project. When people learn the whole process of creating a SW product they will (hopefully) know better what they are capable of and actually finish their projects instead of abandoning them when the first issue appears.
+- Create a feedback system so you can verify that the users are reliable
+    - a counter measure (though it might be ineffective) to the kind of people that create a project and it dies in a week because the initial motivation wears out.
