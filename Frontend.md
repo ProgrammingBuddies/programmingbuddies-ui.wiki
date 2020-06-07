@@ -7,3 +7,4 @@ Tech stack:
 - React
 - Redux
 - Tailwind
+- node-sass
