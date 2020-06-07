@@ -5,4 +5,5 @@ Website design is available for viewing at [Figma](https://www.figma.com/file/sa
 Tech stack:
 - JavaScript
 - React
+- Redux
 - Tailwind
