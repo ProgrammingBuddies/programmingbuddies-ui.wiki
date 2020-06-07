@@ -6,5 +6,6 @@ Tech stack:
 - JavaScript
 - React
 - Redux
+- Ant Design
 - Tailwind
 - node-sass
