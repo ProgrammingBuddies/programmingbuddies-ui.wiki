@@ -19,4 +19,4 @@
 - Tech stack choice matters
 - Motivation behind the project
 - Know how many people will work on the project
-- Timezones and time amount to dedicate
+- Scheduling the time of collaboration
