@@ -12,9 +12,8 @@
     - Feedback to the whole project
 
 ## Feature proposals and expectations
-- Find medium-large scale project
+- Find project by its scale
 - Good project manager
-- Find small-medium scale project
 - Passionate and like-minded people
 - Project in my domain of interest
 - Tech stack choice matters
