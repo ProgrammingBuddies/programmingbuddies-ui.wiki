@@ -11,7 +11,10 @@
     - Feedback to team members
     - Feedback to the whole project
 
-## Feature proposals and expectations
+## Feature proposals
+- Studying sessions, online meet-ups or mentoring lessons
+
+## Project's expectations
 - Find project by its scale
 - Good project manager
 - Passionate and like-minded people
