@@ -15,11 +15,11 @@
 - Studying sessions, online meet-ups or mentoring lessons
 
 ## Project's expectations
-- Find project by its scale
+- Find projects by scale
 - Good project manager
 - Passionate and like-minded people
-- Project in my domain of interest
-- Tech stack choice matters
-- Motivation behind the project
-- Know how many people will work on the project
+- Projects in my domain of interest
+- Tech stack of it (language, framework etc.)
+- Motivation, Goal and Idea behind the project
+- Precise limits on collaborator count (min/max)
 - Scheduling the time of collaboration
