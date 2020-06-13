@@ -17,7 +17,7 @@
 ## Project's expectations
 - Find projects by scale
 - Good project manager
-- Passionate and like-minded people
+- Passionate and like-minded people (Myers Briggs personality types could be helpful)
 - Projects in my domain of interest
 - Tech stack of it (language, framework etc.)
 - Motivation, Goal and Idea behind the project
