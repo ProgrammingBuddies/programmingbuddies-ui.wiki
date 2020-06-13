@@ -10,3 +10,14 @@
 - Feedback system
     - Feedback to team members
     - Feedback to the whole project
+
+## Feature proposals and expectations
+- Find medium-large scale project
+- Good project manager
+- Find small-medium scale project
+- Passionate and like-minded people
+- Project in my domain of interest
+- Tech stack choice matters
+- Motivation behind the project
+- Know how many people will work on the project
+- Timezones and time amount to dedicate
