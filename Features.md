@@ -23,3 +23,5 @@
 - Motivation, Goal and Idea behind the project
 - Precise limits on collaborator count (min/max people that you'll be working with)
 - Scheduling the time of collaboration
+- How established and active project is
+- Usefulness of the project (if it solves any real problem(s), not just a practice project)
